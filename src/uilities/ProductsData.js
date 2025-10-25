@@ -1,0 +1,12 @@
+export let ProductsData = [
+{id:1,title:'redmi',price:25000, img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/d/o/q/-original-imahdde7qcfymps9.jpeg?q=70',description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:2,title:'iphone',price:35000,img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/z/3/-original-imagtc5fqyz8tu4c.jpeg?q=70',description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:3,title:'vivo',price:45000,  img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/t/v/-original-imahavdv28z4nrkn.jpeg?q=70',description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:4,title:'oneplus',price:55000,img:'https://rukminim2.flixcart.com/image/612/612/xif0q/mobile/b/z/v/13s-5g-cph2723-oneplus-original-imahdhmzjah7cypa.jpeg?q=70', description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:5,title:'nokia',price:35000, img:'https://rukminim2.flixcart.com/image/612/612/xif0q/mobile/g/s/r/105-single-sim-keypad-mobile-phone-with-wireless-fm-radio-ta-original-imah53fqhhqyadgd.jpeg?q=70', description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:6,title:'samsung',price:65000,img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/g/d/p/-original-imahcre2gqhfqgd8.jpeg?q=70',description:'Lorem   Aperiam, repudiandae!'},
+{id:7,title:'redmi',price:25000, img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/d/o/q/-original-imahdde7qcfymps9.jpeg?q=70',description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:8,title:'iphone',price:35000,img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/z/3/-original-imagtc5fqyz8tu4c.jpeg?q=70',description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:9,title:'vivo',price:45000,  img:'https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/j/t/v/-original-imahavdv28z4nrkn.jpeg?q=70',description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+{id:10,title:'oneplus',price:55000,img:'https://rukminim2.flixcart.com/image/612/612/xif0q/mobile/b/z/v/13s-5g-cph2723-oneplus-original-imahdhmzjah7cypa.jpeg?q=70', description:'Lorem ipsum dolor sit amet consectetur, adipisicing elit. Aperiam, repudiandae!'},
+]
